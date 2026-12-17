@@ -32,15 +32,23 @@ Item {
         onTriggered: poller.running = true
     }
 
+    Rectangle {
+        anchors.fill: parent
+        color: "#fff1e5"
+        border.color: "#ccc1b7"
+        border.width: 1
+        radius: 2
+    }
+
     Text {
         id: label
         anchors.centerIn: parent
         text: root.displayText
-        color: root.severity === "critical" ? "#f38ba8"
-             : root.severity === "warning"  ? "#fab387"
-             : root.severity === "normal"   ? "#a6e3a1"
-             : "#7f849c"
+        color: root.severity === "critical" ? "#990f3d"
+             : root.severity === "warning"  ? "#b35c00"
+             : root.severity === "normal"   ? "#0d7680"
+             : "#66605c"
         font.pixelSize: 12
-        font.family: "monospace"
+        font.family: "Georgia"
     }
 }

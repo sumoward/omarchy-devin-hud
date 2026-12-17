@@ -83,3 +83,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), and [CODE_OF
 ## Licence
 
 [MIT](LICENSE) © Brian Ward. (`manifest.json` already declared `"license": "MIT"`; the `LICENSE` file itself was added during repository standardisation.)
+
+## Styling
+
+Financial Times look and feel: salmon paper (`#fff1e5`), dark ink (`#33302e`), claret (`#990f3d`) and teal (`#0d7680`) accents, clean rules and serif display headings. Status colours for warnings/errors are retained. Preview images may need recapture on Omarchy to reflect the current styling.
