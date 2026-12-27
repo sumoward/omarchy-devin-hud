@@ -2,15 +2,19 @@
   "schemaVersion": 1,
   "id": "sumoward.devin-hud",
   "name": "Devin HUD",
-  "version": "0.1.0",
-  "author": "Brian Ward",
+  "version": "0.1.1",
+  "author": "sumoward",
   "license": "MIT",
-  "description": "Persistent Omarchy HUD showing live Devin CLI context window usage and quota.",
-  "kinds": ["bar-widget"],
-  "entryPoints": { "barWidget": "DevinHud.qml" },
+  "description": "Persistent Omarchy bar and tmux HUD showing live Devin CLI context window usage and quota.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "DevinHud.qml"
+  },
   "barWidget": {
     "displayName": "Devin HUD",
-    "category": "Status",
+    "category": "Developer Tools",
     "allowMultiple": false,
     "defaultSection": "right"
   }
